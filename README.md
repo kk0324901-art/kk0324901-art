@@ -1,6 +1,6 @@
 # Kavin
 
-### B.Tech Information Technology Student | Blockchain Developer | AI Enthusiast
+### B.Tech Information Technology Student | Blockchain Developer | AI Enthusiast .
 
 Welcome to my GitHub profile.
 
@@ -32,6 +32,7 @@ I am an Information Technology student passionate about software development, bl
 - SQLite
 - Hugging Face
 - OpenRouter API
+- Openzeppelin
 
 **Development Tools**
 - Git and GitHub
@@ -101,11 +102,11 @@ An Earth observation application focused on monitoring global flowering phenolog
 - AI Application Development. 
 
 ## Connect With Me
-
-- GitHub: https://github.com/YOUR_USERNAME
+ 
+- GitHub: https://github.com/kk0324901-art
 - LinkedIn: www.linkedin.com/in/
 kavin-kumar-v-6b5031378
-
+- Phone : +917708380812
 - Email: kk0324901@gmail.com
 
 ## Personal Philosophy
